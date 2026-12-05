@@ -5,7 +5,8 @@ A German-language, static site for Skin And Nails in Stanz, Tirol. It uses plain
 ## Pages
 
 - `/` – home
-- `/services/`, `/services/feet/`, `/services/nails/`
+- `/#Behandlungen` – treatment section on the homepage
+- `/behandlungen/kosmetik/`, `/behandlungen/fusspflege/`, `/behandlungen/manikuere/`, `/behandlungen/makeup/`
 - `/news/`, `/news/article1/`, `/news/article2/`
 - `/gallery/`, `/ueber-mich`, `/kontakt/`
 
