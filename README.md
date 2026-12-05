@@ -16,7 +16,5 @@ Each route is a directory containing `index.html`, so it works with GitHub Pages
 
 - Replace the clearly labeled demo contact information in `kontakt/index.html` with actual telephone, email, opening-hours, and social profile details.
 - Replace Lorem ipsum demo articles and review the service/about copy.
-- Verify the postal address: the site currently uses `6500 Stanz` as requested.
-- The image assets currently use JPG/PNG; paths can be updated after converting images to WebP.
 
-To publish, enable GitHub Pages for the repository's deployment branch/root in the repository settings.
+
